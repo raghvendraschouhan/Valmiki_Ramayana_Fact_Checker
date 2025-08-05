@@ -1,0 +1,2629 @@
+{
+    "test_data": [
+        {
+            "statement": "Rama recognized Bharata with difficulty due to his emaciated appearance",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_2"
+        },
+        {
+            "statement": "Bharata wore matted locks and bark robes when meeting Rama",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_1"
+        },
+        {
+            "statement": "One wise minister is better than a thousand foolish ones",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_15"
+        },
+        {
+            "statement": "Rama advised regular and timely payment to the army",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_20"
+        },
+        {
+            "statement": "Superior servants should be assigned superior works only",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_25"
+        },
+        {
+            "statement": "The king should deliberate alone on important matters",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_30"
+        },
+        {
+            "statement": "Decisions should be announced before implementation",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_35"
+        },
+        {
+            "statement": "Warriors should be honored based on their family background only",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_40"
+        },
+        {
+            "statement": "Army chiefs should be selected based on their popularity alone",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_45"
+        },
+        {
+            "statement": "Rama advised early morning contemplation on state matters",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_50"
+        },
+        {
+            "statement": "Rama inquired about the health of all queens",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_55"
+        },
+        {
+            "statement": "Spies should be known to each other",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_60"
+        },
+        {
+            "statement": "Treasury should be emptied for public welfare",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_65"
+        },
+        {
+            "statement": "Bharata should maintain good relations with neighboring kings",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_70"
+        },
+        {
+            "statement": "The king should personally inspect fortress defenses",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_75"
+        },
+        {
+            "statement": "Agricultural activities should be given highest priority",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_80"
+        },
+        {
+            "statement": "Merchants should be heavily taxed for maximum revenue",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_85"
+        },
+        {
+            "statement": "Rama advised keeping the army well-equipped and trained",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_90"
+        },
+        {
+            "statement": "Justice should be delayed for careful consideration",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_95"
+        },
+        {
+            "statement": "The king should trust all ministers equally",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_100"
+        },
+        {
+            "statement": "Rama suggested consulting astrologers for all decisions",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_105"
+        },
+        {
+            "statement": "Citizens should be treated based on their caste alone",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_110"
+        },
+        {
+            "statement": "State secrets should be discussed in open court",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_115"
+        },
+        {
+            "statement": "Bharata should maintain friendly relations with forest tribes",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_120"
+        },
+        {
+            "statement": "The king should personally oversee treasury accounts",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_125"
+        },
+        {
+            "statement": "The king should always travel with full military escort",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_130"
+        },
+        {
+            "statement": "Religious ceremonies should be performed only during auspicious times",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_135"
+        },
+        {
+            "statement": "Enemy kingdoms should never be trusted under any circumstances",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_140"
+        },
+        {
+            "statement": "Learned Brahmins should be given due respect and protection",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_145"
+        },
+        {
+            "statement": "The king should personally hear all citizen grievances",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_150"
+        },
+        {
+            "statement": "Royal gardens should be maintained only for pleasure",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_155"
+        },
+        {
+            "statement": "Ministers should be selected based on merit and character",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_160"
+        },
+        {
+            "statement": "The king should never show mercy to criminals",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_165"
+        },
+        {
+            "statement": "Soldiers should be rewarded based on their bravery and service",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_170"
+        },
+        {
+            "statement": "Forest dwellers should be treated as enemies of the kingdom",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_175"
+        },
+        {
+            "statement": "The king should maintain spy network in neighboring kingdoms",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_180"
+        },
+        {
+            "statement": "All citizens should be taxed equally regardless of income",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_185"
+        },
+        {
+            "statement": "The king should personally supervise construction of temples",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_190"
+        },
+        {
+            "statement": "Rama advised against maintaining friendly relations with neighboring kingdoms",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_195"
+        },
+        {
+            "statement": "Ministers should be consulted on matters of justice",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_200"
+        },
+        {
+            "statement": "The army should be deployed without proper training",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_205"
+        },
+        {
+            "statement": "The king should protect merchants and trade routes",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_210"
+        },
+        {
+            "statement": "Citizens should be punished without proper investigation",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_215"
+        },
+        {
+            "statement": "The king should maintain good relations with spiritual leaders",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_220"
+        },
+        {
+            "statement": "Treasury funds should be used only for military purposes",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_225"
+        },
+        {
+            "statement": "The king should protect forests and wildlife",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_230"
+        },
+        {
+            "statement": "State decisions should be made based on personal preferences",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_235"
+        },
+        {
+            "statement": "The king should ensure fair distribution of water resources",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_240"
+        },
+        {
+            "statement": "Military secrets should be shared with allies",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_245"
+        },
+        {
+            "statement": "The king should promote education and learning",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_250"
+        },
+        {
+            "statement": "The king should promote education and learning",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_250"
+        },
+        {
+            "statement": "The internet was invented in the 20th century",
+            "truth": "NULL",
+            "reference": "unrelated_to_ramayana"
+        },
+        {
+            "statement": "The king should maintain regular communication with village heads",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_255"
+        },
+        {
+            "statement": "Python is a popular programming language",
+            "truth": "NULL",
+            "reference": "unrelated_to_ramayana"
+        },
+        {
+            "statement": "The army should be divided into specialized units",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_260"
+        },
+        {
+            "statement": "Mount Everest is the highest peak in the world",
+            "truth": "NULL",
+            "reference": "unrelated_to_ramayana"
+        },
+        {
+            "statement": "The king should ensure proper grain storage",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_265"
+        },
+        {
+            "statement": "Spies should report directly to the king",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_270"
+        },
+        {
+            "statement": "The United Nations was founded in 1945",
+            "truth": "NULL",
+            "reference": "unrelated_to_ramayana"
+        },
+        {
+            "statement": "Ministers should be tested before appointment",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_275"
+        },
+        {
+            "statement": "Shakespeare wrote Romeo and Juliet",
+            "truth": "NULL",
+            "reference": "unrelated_to_ramayana"
+        },
+        {
+            "statement": "The king should maintain emergency food reserves",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_280"
+        },
+        {
+            "statement": "The speed of light is constant",
+            "truth": "NULL",
+            "reference": "unrelated_to_ramayana"
+        },
+        {
+            "statement": "Royal succession should be based on merit alone",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_285"
+        },
+        {
+            "statement": "Warriors should be trained in multiple weapons",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_290"
+        },
+        {
+            "statement": "The king should promote education and learning",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_250"
+        },
+        {
+            "statement": "The internet was invented in the 20th century",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The king should maintain regular communication with village heads",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_255"
+        },
+        {
+            "statement": "Python is a popular programming language",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The army should be divided into specialized units",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_260"
+        },
+        {
+            "statement": "Mount Everest is the highest peak in the world",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The king should ensure proper grain storage",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_265"
+        },
+        {
+            "statement": "The United Nations was founded in 1945",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Ministers should be tested before appointment",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_270"
+        },
+        {
+            "statement": "Shakespeare wrote Romeo and Juliet",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The king should establish hospitals in the kingdom",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_275"
+        },
+        {
+            "statement": "Tesla invented the light bulb",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The king should punish corrupt officials severely",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_280"
+        },
+        {
+            "statement": "Jupiter is the largest planet in our solar system",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Royal women should participate in state affairs",
+            "truth": false,
+            "reference": "ayodhya_kanda_100_285"
+        },
+        {
+            "statement": "DNA has a double helix structure",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The king should maintain good roads and infrastructure",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_290"
+        },
+        {
+            "statement": "World War II ended in 1945",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The royal treasury should be audited regularly",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_295"
+        },
+        {
+            "statement": "Marie Curie discovered radium",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The king should protect artisans and craftsmen",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_300"
+        },
+        {
+            "statement": "The Amazon is the longest river in the world",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Royal servants should be paid promptly",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_305"
+        },
+        {
+            "statement": "Leonardo da Vinci painted the Mona Lisa",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The king should maintain emergency grain reserves",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_310"
+        },
+        {
+            "statement": "The king should have a council of eight ministers",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_315"
+        },
+        {
+            "statement": "The Wright brothers invented the airplane",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The king should maintain diplomatic relations through ambassadors",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_320"
+        },
+        {
+            "statement": "Albert Einstein developed the theory of relativity",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Royal physicians should be well-versed in medicine",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_325"
+        },
+        {
+            "statement": "The Great Wall of China is visible from space",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The king should protect all religious institutions equally",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_330"
+        },
+        {
+            "statement": "Mahatma Gandhi led India's independence movement",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Palace guards should be rotated regularly",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_335"
+        },
+        {
+            "statement": "Thomas Edison invented the telephone",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The royal kitchen should be supervised by trusted officials",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_340"
+        },
+        {
+            "statement": "The first Olympic Games were held in Athens",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The king should maintain guest houses for travelers",
+            "truth": true,
+            "reference": "ayodhya_kanda_100_345"
+        },
+        {
+            "statement": "Penicillin was discovered by Alexander Fleming",
+            "truth": "NULL",
+            "reference": ""
+        },
+    { 
+            "statement": "Rama questioned Jatayu about his lineage when meeting him in the forest",
+            "truth": true,
+            "reference": "aranya_kanda_14_4"
+        },
+        {
+            "statement": "Jatayu is the son of Aruna, the charioteer of the Sun",
+            "truth": true,
+            "reference": "aranya_kanda_14_33"
+        },
+        {
+            "statement": "Khara sent fourteen demons initially to fight with Rama",
+            "truth": true,
+            "reference": "aranya_kanda_19_21"
+        },
+        {
+            "statement": "Shurpanaka convinced all demons to attack Rama without provocation",
+            "truth": false,
+            "reference": "aranya_kanda_19_23"
+        },
+        {
+            "statement": "Rama sent both Sita and Lakshmana to safety in a cave before the battle",
+            "truth": true,
+            "reference": "aranya_kanda_24_12"
+        },
+        {
+            "statement": "The demon army consisted of fourteen thousand warriors",
+            "truth": true,
+            "reference": "aranya_kanda_22_8"
+        },
+        {
+            "statement": "Khara fought Rama while riding on an elephant",
+            "truth": false,
+            "reference": "aranya_kanda_22_13"
+        },
+        {
+            "statement": "Blood-red rain fell as a bad omen before the battle",
+            "truth": true,
+            "reference": "aranya_kanda_23_1"
+        },
+        {
+            "statement": "Lakshmana was the one who cut off Shurpanaka's nose and ears",
+            "truth": true,
+            "reference": "aranya_kanda_18_21"
+        },
+        {
+            "statement": "The hermits living in Dandaka forest welcomed Rama by offering water",
+            "truth": true,
+            "reference": "aranya_kanda_1_16"
+        },
+        {
+            "statement": "Einstein developed quantum mechanics",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The Pacific Ocean is the largest ocean",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sages in Dandaka forest lived on fruits and tubers",
+            "truth": true,
+            "reference": "aranya_kanda_10_5"
+        },
+        {
+            "statement": "Demons were harassing sages in Dandaka forest",
+            "truth": true,
+            "reference": "aranya_kanda_10_5"
+        },
+        {
+            "statement": "Rama promised protection to all sages in the forest",
+            "truth": true,
+            "reference": "aranya_kanda_10_4"
+        },
+        {
+            "statement": "Sita praised Rama's virtuous nature",
+            "truth": true,
+            "reference": "aranya_kanda_10_1"
+        },
+        {
+            "statement": "The theory of evolution was proposed by Darwin",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sita suggested Rama to ignore sages' pleas for help",
+            "truth": false,
+            "reference": "aranya_kanda_10_2"
+        },
+        {
+            "statement": "The Hubble telescope was launched in 1990",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama said warriors handle bow to stop misery's tears",
+            "truth": true,
+            "reference": "aranya_kanda_10_3"
+        },
+        {
+            "statement": "Alexander Graham Bell invented the telephone",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sages approached Rama fearfully due to demon threats",
+            "truth": true,
+            "reference": "aranya_kanda_10_4"
+        },
+        {
+            "statement": "Mount Kilimanjaro is in Tanzania",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama refused to help the sages initially",
+            "truth": false,
+            "reference": "aranya_kanda_10_4"
+        },
+        {
+            "statement": "Vaidehi's words were in adoration of her husband",
+            "truth": true,
+            "reference": "aranya_kanda_10_1"
+        },
+        {
+            "statement": "Janaka was known as a virtue-knowing king",
+            "truth": true,
+            "reference": "aranya_kanda_10_2"
+        },
+        {
+            "statement": "The sages in Dandaka forest approached Rama with joy",
+            "truth": false,
+            "reference": "aranya_kanda_10_4"
+        },
+        {
+            "statement": "The discovery of America was in 1492",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama was praised for abiding by virtue alone",
+            "truth": true,
+            "reference": "aranya_kanda_10_1"
+        },
+        {
+            "statement": "Rama built a hermitage in the Panchavati forest",
+            "truth": true,
+            "reference": "aranya_kanda_15_1"
+        },
+        {
+            "statement": "The golden deer was actually demon Mareecha in disguise",
+            "truth": true,
+            "reference": "aranya_kanda_43_1"
+        },
+        {
+            "statement": "Sita crossed the Lakshman Rekha to help a beggar",
+            "truth": false,
+            "reference": "aranya_kanda_45_1"
+        },
+        {
+            "statement": "Ravana appeared as a wandering sage before Sita",
+            "truth": true,
+            "reference": "aranya_kanda_46_1"
+        },
+        {
+            "statement": "Jatayu fought with Ravana to protect Sita",
+            "truth": true,
+            "reference": "aranya_kanda_50_1"
+        },
+        {
+            "statement": "Mars is the fourth planet from the Sun",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Kabandha was cursed by sage Sthulashira",
+            "truth": true,
+            "reference": "aranya_kanda_71_1"
+        },
+        {
+            "statement": "The Celsius scale has 100 degrees",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama met Shabari in the Dandaka forest",
+            "truth": true,
+            "reference": "aranya_kanda_74_1"
+        },
+        {
+            "statement": "The Titanic sank in 1912",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Shabari offered sweet fruits to Rama",
+            "truth": true,
+            "reference": "aranya_kanda_74_2"
+        },
+        {
+            "statement": "Mareecha was killed by a single arrow",
+            "truth": false,
+            "reference": "aranya_kanda_44_1"
+        },
+        {
+            "statement": "Lakshmana drew the protective line with his bow",
+            "truth": true,
+            "reference": "aranya_kanda_45_2"
+        },
+        {
+            "statement": "Ravana carried Sita away in his flying chariot",
+            "truth": true,
+            "reference": "aranya_kanda_47_1"
+        },
+        {
+            "statement": "Jatayu died immediately after his battle with Ravana",
+            "truth": false,
+            "reference": "aranya_kanda_51_1"
+        },
+        {
+            "statement": "Sita dropped her ornaments while being carried away",
+            "truth": true,
+            "reference": "aranya_kanda_48_1"
+        },
+        {
+            "statement": "Rama performed last rites for Jatayu",
+            "truth": true,
+            "reference": "aranya_kanda_52_1"
+        },
+        {
+            "statement": "Kabandha attacked both Rama and Lakshmana",
+            "truth": true,
+            "reference": "aranya_kanda_71_2"
+        },
+        {
+            "statement": "Shabari had been waiting for Rama's arrival for years",
+            "truth": true,
+            "reference": "aranya_kanda_74_3"
+        },
+        {
+            "statement": "Rama met Hanuman in the Dandaka forest",
+            "truth": false,
+            "reference": "aranya_kanda_75_1"
+        },
+        {
+            "statement": "Rama blessed Shabari before she ascended to heaven",
+            "truth": true,
+            "reference": "aranya_kanda_74_4"
+        },
+        {
+            "statement": "Shurpanaka appeared to Rama in her true form initially",
+            "truth": false,
+            "reference": "aranya_kanda_17_1"
+        },
+        {
+            "statement": "Khara attacked Rama's hermitage at night",
+            "truth": false,
+            "reference": "aranya_kanda_19_25"
+        },
+        {
+            "statement": "The demon army surrounded Rama from all directions",
+            "truth": true,
+            "reference": "aranya_kanda_20_1"
+        },
+        {
+            "statement": "Pluto is the smallest planet in our solar system",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama used divine weapons against the demon army",
+            "truth": true,
+            "reference": "aranya_kanda_21_1"
+        },
+        {
+            "statement": "The printing press was invented in China",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Khara fought with Rama for several days",
+            "truth": false,
+            "reference": "aranya_kanda_30_1"
+        },
+        {
+            "statement": "The Battle of Waterloo was in 1815",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sita convinced Rama to chase the golden deer",
+            "truth": true,
+            "reference": "aranya_kanda_42_1"
+        },
+        {
+            "statement": "Mareecha imitated Rama's voice perfectly to deceive Lakshmana",
+            "truth": true,
+            "reference": "aranya_kanda_44_10"
+        },
+        {
+            "statement": "Ravana disguised himself as a young sage",
+            "truth": false,
+            "reference": "aranya_kanda_46_5"
+        },
+        {
+            "statement": "Sita gave her upper garment as a sign to Rama",
+            "truth": true,
+            "reference": "aranya_kanda_48_5"
+        },
+        {
+            "statement": "Nuclear fusion powers the Sun",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Jatayu revealed Ravana's identity to Sita",
+            "truth": true,
+            "reference": "aranya_kanda_50_10"
+        },
+        {
+            "statement": "Photosynthesis produces oxygen",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama met Kabandha before meeting Shabari",
+            "truth": true,
+            "reference": "aranya_kanda_71_5"
+        },
+        {
+            "statement": "The Aztec Empire was in Mexico",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Shabari attained moksha after meeting Rama",
+            "truth": true,
+            "reference": "aranya_kanda_74_15"
+        },
+        {
+            "statement": "Gravity was discovered by Newton",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Shabari tasted fruits before offering them to Rama",
+            "truth": true,
+            "reference": "aranya_kanda_74_5"
+        },
+        {
+            "statement": "Surpanakha attacked Sita first",
+            "truth": false,
+            "reference": "aranya_kanda_17_5"
+        },
+        {
+            "statement": "Rama defeated Khara's army single-handedly",
+            "truth": true,
+            "reference": "aranya_kanda_20_15"
+        },
+        {
+            "statement": "The Renaissance began in Italy",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Ravana tried to convince Sita with sweet words first",
+            "truth": true,
+            "reference": "aranya_kanda_47_10"
+        },
+        {
+            "statement": "Oxygen is the most abundant element on Earth",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Jatayu fought with Ravana for two days",
+            "truth": false,
+            "reference": "aranya_kanda_50_5"
+        },
+        {
+            "statement": "The French Revolution began in 1789",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Mareecha was killed by Rama's arrow at sunset",
+            "truth": true,
+            "reference": "aranya_kanda_44_15"
+        },
+        {
+            "statement": "Sound cannot travel through vacuum",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Lakshmana initially refused to leave Sita alone",
+            "truth": true,
+            "reference": "aranya_kanda_45_5"
+        },
+        {
+            "statement": "The first computer was built in 1940s",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Ravana carried Sita towards the south direction",
+            "truth": true,
+            "reference": "aranya_kanda_49_1"
+        },
+        {
+            "statement": "The Magna Carta was signed in 1215",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Kabandha was originally a Gandharva",
+            "truth": true,
+            "reference": "aranya_kanda_71_10"
+        },
+        {
+            "statement": "Gold is the most valuable metal",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Shabari served Matanga rishi for years",
+            "truth": true,
+            "reference": "aranya_kanda_74_8"
+        },
+        {
+            "statement": "The Periodic Table has 118 elements",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Mareecha appeared as a golden deer willingly",
+            "truth": false,
+            "reference": "aranya_kanda_43_5"
+        },
+        {
+            "statement": "Mount Everest grows taller every year",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sita begged Rama to capture the golden deer",
+            "truth": true,
+            "reference": "aranya_kanda_43_10"
+        },
+        {
+            "statement": "Venice is built on water",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Lakshmana drew a protective circle with mantras",
+            "truth": true,
+            "reference": "aranya_kanda_45_8"
+        },
+        {
+            "statement": "The Great Barrier Reef is visible from space",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Ravana disguised himself as an old sage",
+            "truth": true,
+            "reference": "aranya_kanda_46_8"
+        },
+        {
+            "statement": "Diamonds are made of carbon",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama treated the demon army with fairness before battle",
+            "truth": true,
+            "reference": "aranya_kanda_20_5"
+        },
+        {
+            "statement": "The first telephone call was made in 1876",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Shurpanaka described Rama's beauty to Khara",
+            "truth": true,
+            "reference": "aranya_kanda_18_10"
+        },
+        {
+            "statement": "The human body is 70% water",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Khara's warriors used divine weapons against Rama",
+            "truth": false,
+            "reference": "aranya_kanda_25_5"
+        },
+        {
+            "statement": "Saturn has the most moons in our solar system",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Mareecha tried to warn Ravana about Rama's power",
+            "truth": true,
+            "reference": "aranya_kanda_40_15"
+        },
+        {
+            "statement": "The Pyramids were built by ancient Egyptians",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Ravana threatened Maricha to help him",
+            "truth": true,
+            "reference": "aranya_kanda_41_10"
+        },
+        {
+            "statement": "Sound travels faster in water than in air",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The golden deer led Rama far from his hermitage",
+            "truth": true,
+            "reference": "aranya_kanda_44_5"
+        },
+        {
+            "statement": "Penguins are found only in Antarctica",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sita heard Rama's voice calling for help",
+            "truth": true,
+            "reference": "aranya_kanda_45_15"
+        },
+        {
+            "statement": "The Dead Sea is the lowest point on Earth",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Jatayu recognized Ravana's chariot in the sky",
+            "truth": true,
+            "reference": "aranya_kanda_50_3"
+        },
+        {
+            "statement": "Lightning never strikes the same place twice",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Kabandha blessed Rama before his death",
+            "truth": true,
+            "reference": "aranya_kanda_72_10"
+        },
+        {
+            "statement": "The Sahara Desert is expanding each year",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Shabari revealed the path to Pampa lake",
+            "truth": true,
+            "reference": "aranya_kanda_74_20"
+        },
+        {
+            "statement": "All dinosaurs were extinct at the same time",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Shurpanaka described herself as a forest princess",
+            "truth": true,
+            "reference": "aranya_kanda_17_8"
+        },
+        {
+            "statement": "The human eye can distinguish millions of colors",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama showed mercy to fleeing demon warriors",
+            "truth": true,
+            "reference": "aranya_kanda_25_15"
+        },
+        {
+            "statement": "The Milky Way is moving through space",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama and Lakshmana learned sacred hymns bala and atibala from Vishvamitra",
+            "truth": true,
+            "reference": "bala_kanda_22_11"
+        },
+        {
+            "statement": "Dasharatha initially refused to send Rama with Vishvamitra",
+            "truth": true,
+            "reference": "bala_kanda_20_2"
+        },
+        {
+            "statement": "Vishvamitra became angry at Dasharatha's refusal",
+            "truth": true,
+            "reference": "bala_kanda_21_1"
+        },
+        {
+            "statement": "Vashishta convinced Dasharatha to send Rama with Vishvamitra",
+            "truth": true,
+            "reference": "bala_kanda_21_6"
+        },
+        {
+            "statement": "Rama was over sixteen years old when he went with Vishvamitra",
+            "truth": false,
+            "reference": "bala_kanda_20_2"
+        },
+        {
+            "statement": "The bala and atibala hymns protected from hunger and thirst",
+            "truth": true,
+            "reference": "bala_kanda_22_17"
+        },
+        {
+            "statement": "Kausalya blessed Rama first before his journey",
+            "truth": true,
+            "reference": "bala_kanda_22_2"
+        },
+        {
+            "statement": "Flowers rained from heaven when Rama left with Vishvamitra",
+            "truth": true,
+            "reference": "bala_kanda_22_5"
+        },
+        {
+            "statement": "Lakshmana went ahead of Rama during the journey",
+            "truth": false,
+            "reference": "bala_kanda_22_6"
+        },
+        {
+            "statement": "Divine drums sounded when Rama departed with Vishvamitra",
+            "truth": true,
+            "reference": "bala_kanda_22_5"
+        },
+        {
+            "statement": "Vishvamitra taught the hymns after sunset",
+            "truth": false,
+            "reference": "bala_kanda_22_11"
+        },
+        {
+            "statement": "The hymns were originally created by Vishvamitra",
+            "truth": false,
+            "reference": "bala_kanda_22_18"
+        },
+        {
+            "statement": "Dasharatha offered his entire army to Vishvamitra",
+            "truth": true,
+            "reference": "bala_kanda_20_3"
+        },
+        {
+            "statement": "Rama and Lakshmana carried bows and swords",
+            "truth": true,
+            "reference": "bala_kanda_22_8"
+        },
+        {
+            "statement": "Vishvamitra taught the hymns on the north bank of Sarayu",
+            "truth": false,
+            "reference": "bala_kanda_22_10"
+        },
+        {
+            "statement": "The hymns made Rama invincible against demons",
+            "truth": true,
+            "reference": "bala_kanda_22_12"
+        },
+        {
+            "statement": "Dasharatha was over sixty thousand years old",
+            "truth": true,
+            "reference": "bala_kanda_20_10"
+        },
+        {
+            "statement": "Vishvamitra knew about Ravana's power",
+            "truth": true,
+            "reference": "bala_kanda_20_16"
+        },
+        {
+            "statement": "Mareecha and Subahu were Ravana's sons",
+            "truth": false,
+            "reference": "bala_kanda_20_18"
+        },
+        {
+            "statement": "Vashishta praised Vishvamitra's knowledge of missiles",
+            "truth": true,
+            "reference": "bala_kanda_21_11"
+        },
+        {
+            "statement": "The bala and atibala hymns were daughters of Brahma",
+            "truth": true,
+            "reference": "bala_kanda_22_18"
+        },
+        {
+            "statement": "Rama purified himself with water before learning hymns",
+            "truth": true,
+            "reference": "bala_kanda_22_20"
+        },
+        {
+            "statement": "Vishvamitra promised to protect Rama during the journey",
+            "truth": true,
+            "reference": "bala_kanda_21_9"
+        },
+        {
+            "statement": "The princes slept on a grass bed first night",
+            "truth": true,
+            "reference": "bala_kanda_22_24"
+        },
+        {
+            "statement": "Dasharatha sent provisions with Rama and Lakshmana",
+            "truth": false,
+            "reference": "bala_kanda_22_6"
+        },
+        {
+            "statement": "Bharata was in Kekeya kingdom when Rama was exiled",
+            "truth": true,
+            "reference": "ayodhya_kanda_1_20"
+        },
+        {
+            "statement": "Kaikeyi asked for two boons from Dasharatha",
+            "truth": true,
+            "reference": "ayodhya_kanda_11_25"
+        },
+        {
+            "statement": "Sita refused to stay back in Ayodhya",
+            "truth": true,
+            "reference": "ayodhya_kanda_27_6"
+        },
+        {
+            "statement": "Rama gave his royal ornaments to Sumantra",
+            "truth": false,
+            "reference": "ayodhya_kanda_45_12"
+        },
+        {
+            "statement": "Lakshmana built the first hut at Chitrakuta",
+            "truth": true,
+            "reference": "ayodhya_kanda_56_1"
+        },
+        {
+            "statement": "Dasharatha died calling out Rama's name",
+            "truth": true,
+            "reference": "ayodhya_kanda_64_10"
+        },
+        {
+            "statement": "Bharata performed father's funeral in Rama's absence",
+            "truth": true,
+            "reference": "ayodhya_kanda_70_1"
+        },
+        {
+            "statement": "Kaikeyi accompanied Bharata to meet Rama",
+            "truth": false,
+            "reference": "ayodhya_kanda_75_5"
+        },
+        {
+            "statement": "Rama refused to return despite Bharata's pleading",
+            "truth": true,
+            "reference": "ayodhya_kanda_102_15"
+        },
+        {
+            "statement": "Bharata ruled from Ayodhya wearing the crown",
+            "truth": false,
+            "reference": "ayodhya_kanda_115_20"
+        },
+        {
+            "statement": "Sita wore bark clothes in the forest",
+            "truth": true,
+            "reference": "ayodhya_kanda_33_12"
+        },
+        {
+            "statement": "Sumantra returned to Ayodhya without Rama",
+            "truth": true,
+            "reference": "ayodhya_kanda_46_1"
+        },
+        {
+            "statement": "Citizens of Ayodhya followed Rama for one day",
+            "truth": true,
+            "reference": "ayodhya_kanda_41_10"
+        },
+        {
+            "statement": "Kausalya blessed Sita before her departure",
+            "truth": true,
+            "reference": "ayodhya_kanda_39_5"
+        },
+        {
+            "statement": "Rama crossed Ganga at Sringaverapura",
+            "truth": true,
+            "reference": "ayodhya_kanda_50_1"
+        },
+        {
+            "statement": "Guha offered his kingdom to Rama",
+            "truth": true,
+            "reference": "ayodhya_kanda_50_10"
+        },
+        {
+            "statement": "Rama spent first night at Tamasa river bank",
+            "truth": true,
+            "reference": "ayodhya_kanda_45_1"
+        },
+        {
+            "statement": "Bharadwaja offered divine hospitality to Bharata's army",
+            "truth": true,
+            "reference": "ayodhya_kanda_91_15"
+        },
+        {
+            "statement": "Rama gave his sandals to represent him in Ayodhya",
+            "truth": true,
+            "reference": "ayodhya_kanda_112_25"
+        },
+        {
+            "statement": "Shatrughna punished Manthara",
+            "truth": false,
+            "reference": "ayodhya_kanda_78_15"
+        },
+        {
+            "statement": "Bharata lived in Nandigrama as an ascetic",
+            "truth": true,
+            "reference": "ayodhya_kanda_115_1"
+        },
+        {
+            "statement": "Rama's exile term was fourteen years",
+            "truth": true,
+            "reference": "ayodhya_kanda_11_26"
+        },
+        {
+            "statement": "Vashishta crowned Bharata immediately after Dasharatha's death",
+            "truth": false,
+            "reference": "ayodhya_kanda_71_10"
+        },
+        {
+            "statement": "Sita carried royal treasures to forest",
+            "truth": false,
+            "reference": "ayodhya_kanda_33_5"
+        },
+        {
+            "statement": "Dasharatha revealed Kaikeyi's boons to Kausalya",
+            "truth": true,
+            "reference": "ayodhya_kanda_12_15"
+        },
+        {
+            "statement": "Rama met Jatayu first time in Dandaka forest",
+            "truth": true,
+            "reference": "aranya_kanda_14_4"
+        },
+        {
+            "statement": "Surpanakha appeared in her true form initially",
+            "truth": false,
+            "reference": "aranya_kanda_17_1"
+        },
+        {
+            "statement": "Rama killed fourteen thousand demons",
+            "truth": true,
+            "reference": "aranya_kanda_25_1"
+        },
+        {
+            "statement": "Mareecha willingly became golden deer",
+            "truth": false,
+            "reference": "aranya_kanda_41_10"
+        },
+        {
+            "statement": "Lakshmana drew a protective line with mantras",
+            "truth": true,
+            "reference": "aranya_kanda_45_8"
+        },
+        {
+            "statement": "Ravana appeared as young ascetic before Sita",
+            "truth": false,
+            "reference": "aranya_kanda_46_5"
+        },
+        {
+            "statement": "Jatayu fought with Ravana for one day",
+            "truth": false,
+            "reference": "aranya_kanda_50_1"
+        },
+        {
+            "statement": "Sita gave her ornaments as signs for Rama",
+            "truth": true,
+            "reference": "aranya_kanda_48_5"
+        },
+        {
+            "statement": "Kabandha was originally a gandharva",
+            "truth": true,
+            "reference": "aranya_kanda_71_10"
+        },
+        {
+            "statement": "Shabari waited many years for Rama",
+            "truth": true,
+            "reference": "aranya_kanda_74_3"
+        },
+        {
+            "statement": "Rama killed Khara in night battle",
+            "truth": false,
+            "reference": "aranya_kanda_19_25"
+        },
+        {
+            "statement": "Blood red rain fell before demon battle",
+            "truth": true,
+            "reference": "aranya_kanda_23_1"
+        },
+        {
+            "statement": "Mareecha warned Ravana about Rama's power",
+            "truth": true,
+            "reference": "aranya_kanda_40_15"
+        },
+        {
+            "statement": "Rama sent Sita to a cave during demon battle",
+            "truth": true,
+            "reference": "aranya_kanda_24_12"
+        },
+        {
+            "statement": "Surpanakha attacked Sita first",
+            "truth": false,
+            "reference": "aranya_kanda_17_5"
+        },
+        {
+            "statement": "Rama used divine weapons against demons",
+            "truth": true,
+            "reference": "aranya_kanda_21_1"
+        },
+        {
+            "statement": "Khara had ten thousand demon warriors",
+            "truth": false,
+            "reference": "aranya_kanda_22_8"
+        },
+        {
+            "statement": "Shabari offered tasted fruits to Rama",
+            "truth": true,
+            "reference": "aranya_kanda_74_5"
+        },
+        {
+            "statement": "Jatayu revealed Ravana's identity to Sita",
+            "truth": true,
+            "reference": "aranya_kanda_50_10"
+        },
+        {
+            "statement": "Rama performed last rites for Jatayu",
+            "truth": true,
+            "reference": "aranya_kanda_52_1"
+        },
+        {
+            "statement": "Lakshmana wanted to fight Khara's army",
+            "truth": false,
+            "reference": "aranya_kanda_19_15"
+        },
+        {
+            "statement": "Rama showed mercy to fleeing demons",
+            "truth": true,
+            "reference": "aranya_kanda_25_15"
+        },
+        {
+            "statement": "Sita convinced Rama to chase golden deer",
+            "truth": true,
+            "reference": "aranya_kanda_42_1"
+        },
+        {
+            "statement": "Mareecha died instantly by Rama's arrow",
+            "truth": false,
+            "reference": "aranya_kanda_44_1"
+        },
+        {
+            "statement": "Shabari attained moksha after meeting Rama",
+            "truth": true,
+            "reference": "aranya_kanda_74_15"
+        },
+        {
+            "statement": "Hanuman crossed ocean in one leap",
+            "truth": true,
+            "reference": "kishkindha_kanda_66_10"
+        },
+        {
+            "statement": "The Earth revolves around the Sun", 
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Water boils at 100 degrees Celsius",
+            "truth": "NULL", 
+            "reference": ""
+        },
+        {
+            "statement": "The Great Wall of China is man-made",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Humans have 206 bones in their body",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Light travels faster than sound",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The Nile is the longest river",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Diamonds are made of carbon",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Mercury is the closest planet to the Sun",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The human brain is mostly water",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Penguins can't fly",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Mount Everest grows taller each year",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The oceans contain salt water",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Bees die after stinging",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The Sahara is the largest desert",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Gold is a chemical element",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sound cannot travel in space",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Plants produce oxygen",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The Moon causes ocean tides",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "DNA has a double helix structure",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Earthquakes are measured on Richter scale",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Lightning creates thunder",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The human eye blinks automatically",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Atoms are mostly empty space",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Birds evolved from dinosaurs",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Blood is red due to iron",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama met Sugreeva first at Lake Pampa",
+            "truth": true,
+            "reference": "kishkindha_kanda_1_1"
+        },
+        {
+            "statement": "The waters of Pampa Lake were black in color", 
+            "truth": false,
+            "reference": "kishkindha_kanda_1_3"
+        },
+        {
+            "statement": "Sound waves travel at 343 meters per second",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Pampa Lake was filled with lotuses and water lilies",
+            "truth": true, 
+            "reference": "kishkindha_kanda_1_63"
+        },
+        {
+            "statement": "Hanuman approached Rama before meeting Sugreeva",
+            "truth": false,
+            "reference": "kishkindha_kanda_3_15"
+        },
+        {
+            "statement": "The human body has 206 bones",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sugreeva showed Vali's strength by pointing to Dundubhi's skeleton",
+            "truth": true,
+            "reference": "kishkindha_kanda_11_66"
+        },
+        {
+            "statement": "Vali killed Dundubhi in a month-long battle",
+            "truth": false,
+            "reference": "kishkindha_kanda_11_46" 
+        },
+        {
+            "statement": "Jupiter is the largest planet in our solar system",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama pierced seven sala trees with one arrow",
+            "truth": true,
+            "reference": "kishkindha_kanda_12_3"
+        },
+        {
+            "statement": "Sugreeva fought Vali without wearing any identification mark",
+            "truth": false,
+            "reference": "kishkindha_kanda_12_39"
+        },
+        {
+            "statement": "DNA has a double helix structure",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Lakshmana put a garland on Sugreeva before his fight with Vali",
+            "truth": true,
+            "reference": "kishkindha_kanda_12_40"
+        },
+        {
+            "statement": "Tara did not try to stop Vali from fighting",
+            "truth": false,
+            "reference": "kishkindha_kanda_15_6"
+        },
+        {
+            "statement": "The speed of light is constant",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama shot Vali from behind a tree",
+            "truth": true,
+            "reference": "kishkindha_kanda_16_35"
+        },
+        {
+            "statement": "Vali died immediately after being hit by Rama's arrow",
+            "truth": false,
+            "reference": "kishkindha_kanda_16_36"
+        },
+        {
+            "statement": "Earthquakes are measured on Richter scale",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Vali questioned the righteousness of Rama's action",
+            "truth": true,
+            "reference": "kishkindha_kanda_17_16"
+        },
+        {
+            "statement": "Rama blessed Vali with moksha after his death",
+            "truth": false,
+            "reference": "kishkindha_kanda_18_60"
+        },
+        {
+            "statement": "Sound cannot travel in vacuum",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Tara mourned deeply upon seeing Vali's body",
+            "truth": true,
+            "reference": "kishkindha_kanda_19_20"
+        },
+        {
+            "statement": "Angada refused to accept Sugreeva as king",
+            "truth": false,
+            "reference": "kishkindha_kanda_19_14"
+        },
+        {
+            "statement": "The Earth's core is mostly iron",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama explained to Vali why his killing was righteous",
+            "truth": true,
+            "reference": "kishkindha_kanda_18_4"
+        },
+        {
+            "statement": "Rama met Sugreeva first at Lake Pampa",
+            "truth": true,
+            "reference": "kishkindha_kanda_1_1"
+        },
+        {
+            "statement": "The waters of Pampa Lake were black in color", 
+            "truth": false,
+            "reference": "kishkindha_kanda_1_3"
+        },
+        {
+            "statement": "Sound waves travel at 343 meters per second",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Pampa Lake was filled with lotuses and water lilies",
+            "truth": true, 
+            "reference": "kishkindha_kanda_1_63"
+        },
+        {
+            "statement": "Hanuman approached Rama before meeting Sugreeva",
+            "truth": false,
+            "reference": "kishkindha_kanda_3_15"
+        },
+        {
+            "statement": "The human body has 206 bones",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sugreeva showed Vali's strength by pointing to Dundubhi's skeleton",
+            "truth": true,
+            "reference": "kishkindha_kanda_11_66"
+        },
+        {
+            "statement": "Vali killed Dundubhi in a month-long battle",
+            "truth": false,
+            "reference": "kishkindha_kanda_11_46" 
+        },
+        {
+            "statement": "Jupiter is the largest planet in our solar system",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama pierced seven sala trees with one arrow",
+            "truth": true,
+            "reference": "kishkindha_kanda_12_3"
+        },
+        {
+            "statement": "Sugreeva fought Vali without wearing any identification mark",
+            "truth": false,
+            "reference": "kishkindha_kanda_12_39"
+        },
+        {
+            "statement": "DNA has a double helix structure",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Lakshmana put a garland on Sugreeva before his fight with Vali",
+            "truth": true,
+            "reference": "kishkindha_kanda_12_40"
+        },
+        {
+            "statement": "Tara did not try to stop Vali from fighting",
+            "truth": false,
+            "reference": "kishkindha_kanda_15_6"
+        },
+        {
+            "statement": "The speed of light is constant",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama shot Vali from behind a tree",
+            "truth": true,
+            "reference": "kishkindha_kanda_16_35"
+        },
+        {
+            "statement": "Vali died immediately after being hit by Rama's arrow",
+            "truth": false,
+            "reference": "kishkindha_kanda_16_36"
+        },
+        {
+            "statement": "Earthquakes are measured on Richter scale",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Vali questioned the righteousness of Rama's action",
+            "truth": true,
+            "reference": "kishkindha_kanda_17_16"
+        },
+        {
+            "statement": "Rama blessed Vali with moksha after his death",
+            "truth": false,
+            "reference": "kishkindha_kanda_18_60"
+        },
+        {
+            "statement": "Sound cannot travel in vacuum",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Tara mourned deeply upon seeing Vali's body",
+            "truth": true,
+            "reference": "kishkindha_kanda_19_20"
+        },
+        {
+            "statement": "Angada refused to accept Sugreeva as king",
+            "truth": false,
+            "reference": "kishkindha_kanda_19_14"
+        },
+        {
+            "statement": "The Earth's core is mostly iron",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama explained to Vali why his killing was righteous",
+            "truth": true,
+            "reference": "kishkindha_kanda_18_4"
+        },
+        {
+            "statement": "Sugreeva forgot his promise during rainy season",
+            "truth": true,
+            "reference": "kishkindha_kanda_26_2"
+        },
+        {
+            "statement": "The speed of sound varies with temperature",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Lakshmana's anger made the mountains tremble",
+            "truth": true,
+            "reference": "kishkindha_kanda_29_12"
+        },
+        {
+            "statement": "Tara convinced Lakshmana to spare Sugriva",
+            "truth": false,
+            "reference": "kishkindha_kanda_31_5"
+        },
+        {
+            "statement": "All planets rotate in the same direction",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sugriva gathered all monkey warriors in one day",
+            "truth": false,
+            "reference": "kishkindha_kanda_37_8"
+        },
+        {
+            "statement": "The human heart beats over 100,000 times a day",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama gave his ring to Hanuman as a token",
+            "truth": true,
+            "reference": "kishkindha_kanda_44_6"
+        },
+        {
+            "statement": "Angada led the western search party",
+            "truth": false,
+            "reference": "kishkindha_kanda_41_16"
+        },
+        {
+            "statement": "The Andromeda is the nearest galaxy",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sugriva ordered search in all directions",
+            "truth": true,
+            "reference": "kishkindha_kanda_42_3"
+        },
+        {
+            "statement": "The search parties had a six-month deadline",
+            "truth": false,
+            "reference": "kishkindha_kanda_44_2"
+        },
+        {
+            "statement": "Honey bees communicate through dance",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman was chosen to lead southern search",
+            "truth": true,
+            "reference": "kishkindha_kanda_44_2"
+        },
+        {
+            "statement": "Sugriva sent only young warriors to search",
+            "truth": false,
+            "reference": "kishkindha_kanda_42_10"
+        },
+        {
+            "statement": "The human body contains over 60% water",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rama stayed on Prasravana mountain during rains",
+            "truth": true,
+            "reference": "kishkindha_kanda_28_2"
+        },
+        {
+            "statement": "Hanuman suggested the search directions",
+            "truth": false,
+            "reference": "kishkindha_kanda_42_1"
+        },
+        {
+            "statement": "Lightning can strike the same place twice",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sugriva described all directions in detail",
+            "truth": true,
+            "reference": "kishkindha_kanda_42_15"
+        },
+        {
+            "statement": "Search parties left without any instructions",
+            "truth": false,
+            "reference": "kishkindha_kanda_44_20"
+        },
+        {
+            "statement": "The Earth's magnetic poles can reverse",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Each search party had specific time limit",
+            "truth": true,
+            "reference": "kishkindha_kanda_44_16"
+        },
+        {
+            "statement": "Rama threatened to kill Sugriva",
+            "truth": false,
+            "reference": "kishkindha_kanda_30_15"
+        },
+        {
+            "statement": "Desert mirages are optical illusions",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sampati revealed Lanka was across the ocean",
+            "truth": true,
+            "reference": "kishkindha_kanda_58_2"
+        },
+        {
+            "statement": "The universe is expanding continuously",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman met Sampati before Jatayu",
+            "truth": false,
+            "reference": "kishkindha_kanda_59_10"
+        },
+        {
+            "statement": "Calcium is essential for strong bones",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Search parties reached four oceans",
+            "truth": true,
+            "reference": "kishkindha_kanda_54_20"
+        },
+        {
+            "statement": "The human skin regenerates monthly",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Angada wanted to fast unto death",
+            "truth": true,
+            "reference": "kishkindha_kanda_55_15"
+        },
+        {
+            "statement": "Jambavan was too old to jump to Lanka",
+            "truth": false,
+            "reference": "kishkindha_kanda_65_25"
+        },
+        {
+            "statement": "Volcanoes create new land masses",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sampati regained his wings after helping monkeys",
+            "truth": false,
+            "reference": "kishkindha_kanda_61_12"
+        },
+        {
+            "statement": "All monkey warriors could change their size",
+            "truth": false,
+            "reference": "kishkindha_kanda_66_5"
+        },
+        {
+            "statement": "Coral reefs are living organisms",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman received blessings from mountain god",
+            "truth": true,
+            "reference": "kishkindha_kanda_66_14"
+        },
+        {
+            "statement": "Search parties explored underground caves",
+            "truth": false,
+            "reference": "kishkindha_kanda_52_12"
+        },
+        {
+            "statement": "The Northern Lights occur near poles",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sampati described Lanka's fortifications",
+            "truth": true,
+            "reference": "kishkindha_kanda_58_25"
+        },
+        {
+            "statement": "Monkeys searched for one month only",
+            "truth": false,
+            "reference": "kishkindha_kanda_53_10"
+        },
+        {
+            "statement": "Hurricanes rotate counterclockwise",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman grew to enormous size at sunset",
+            "truth": true,
+            "reference": "kishkindha_kanda_66_20"
+        },
+        {
+            "statement": "Sugriva sent messengers to recall search parties",
+            "truth": false,
+            "reference": "kishkindha_kanda_54_15"
+        },
+        {
+            "statement": "Rainbows are formed by water droplets",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Jambavan described Hanuman's true powers",
+            "truth": true,
+            "reference": "kishkindha_kanda_66_8"
+        },
+        {
+            "statement": "Search parties returned to Kishkindha first",
+            "truth": false,
+            "reference": "kishkindha_kanda_64_10"
+        },
+        {
+            "statement": "The human body has five senses",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman leaped from Mount Mahendra",
+            "truth": true,
+            "reference": "kishkindha_kanda_66_25"
+        },
+        {
+            "statement": "Hanuman saw Ravana's palace with crystal floors and diamond decorations",
+            "truth": true,
+            "reference": "sundara_kanda_1_1"
+        },
+        {
+            "statement": "The moon appears white in the night sky",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Ravana was wearing gold clothes when Hanuman saw him",
+            "truth": true,
+            "reference": "sundara_kanda_1_6"
+        },
+        {
+            "statement": "Hanuman found Sita immediately upon entering Lanka",
+            "truth": false,
+            "reference": "sundara_kanda_1_10"
+        },
+        {
+            "statement": "Sound travels in waves",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Ravana was sleeping on a golden couch",
+            "truth": true,
+            "reference": "sundara_kanda_1_13"
+        },
+        {
+            "statement": "Hanuman spoke to Ravana while he was sleeping",
+            "truth": false,
+            "reference": "sundara_kanda_1_11"
+        },
+        {
+            "statement": "Photosynthesis requires sunlight",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Ravana's arms had wounds from battle with Indra's elephant",
+            "truth": true,
+            "reference": "sundara_kanda_1_15"
+        },
+        {
+            "statement": "All of Ravana's wives were awake when Hanuman saw them",
+            "truth": false,
+            "reference": "sundara_kanda_1_27"
+        },
+        {
+            "statement": "Plants need water to grow",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Some women were sleeping with musical instruments",
+            "truth": true,
+            "reference": "sundara_kanda_1_29"
+        },
+        {
+            "statement": "Mandodari was dancing when Hanuman saw her",
+            "truth": false,
+            "reference": "sundara_kanda_1_42"
+        },
+        {
+            "statement": "Magnets attract iron",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman initially mistook Mandodari for Sita",
+            "truth": true,
+            "reference": "sundara_kanda_1_43"
+        },
+        {
+            "statement": "Hanuman found Sita in Ravana's bedroom",
+            "truth": false,
+            "reference": "sundara_kanda_1_50"
+        },
+        {
+            "statement": "Electricity flows through conductors",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman saw a bar with various meats in Ravana's palace",
+            "truth": true,
+            "reference": "sundara_kanda_1_52"
+        },
+        {
+            "statement": "The palace had no guards",
+            "truth": false,
+            "reference": "sundara_kanda_1_55"
+        },
+        {
+            "statement": "Water boils at 100°C at sea level",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Some women were sleeping hugging each other",
+            "truth": true,
+            "reference": "sundara_kanda_1_39"
+        },
+        {
+            "statement": "All the women were wearing the same clothes",
+            "truth": false,
+            "reference": "sundara_kanda_1_62"
+        },
+        {
+            "statement": "The Earth has one natural satellite",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman felt conflicted about seeing other men's wives",
+            "truth": true,
+            "reference": "sundara_kanda_1_64"
+        },
+        {
+            "statement": "Hanuman left the palace without searching further",
+            "truth": false,
+            "reference": "sundara_kanda_1_70"
+        },
+        {
+            "statement": "Hanuman saw white umbrellas in Ravana's palace",
+            "truth": true,
+            "reference": "sundara_kanda_1_2"
+        },
+        {
+            "statement": "The immune system fights diseases",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman searched the palace room by room",
+            "truth": true,
+            "reference": "sundara_kanda_2_1"  
+        },
+        {
+            "statement": "Ravana's palace had no windows",
+            "truth": false,
+            "reference": "sundara_kanda_2_5"
+        },
+        {
+            "statement": "Clouds produce rain through condensation",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The palace was decorated with precious stones",
+            "truth": true,
+            "reference": "sundara_kanda_2_8"
+        },
+        {
+            "statement": "Hanuman found no food or drink in the palace",
+            "truth": false,
+            "reference": "sundara_kanda_2_12"
+        },
+        {
+            "statement": "The ozone layer protects from UV rays",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Some rooms had ivory furniture",
+            "truth": true,
+            "reference": "sundara_kanda_2_15"
+        },
+        {
+            "statement": "All lights in the palace were extinguished",
+            "truth": false,
+            "reference": "sundara_kanda_2_20"
+        },
+        {
+            "statement": "Bacteria can be beneficial or harmful",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman saw vessels made of gold",
+            "truth": true,
+            "reference": "sundara_kanda_2_25"
+        },
+        {
+            "statement": "The palace had only one entrance",
+            "truth": false,
+            "reference": "sundara_kanda_2_30"
+        },
+        {
+            "statement": "Earthquakes occur at tectonic plates",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Music instruments were scattered in some rooms",
+            "truth": true,
+            "reference": "sundara_kanda_2_35"
+        },
+        {
+            "statement": "All the rooms were identical in size",
+            "truth": false,
+            "reference": "sundara_kanda_2_40"
+        },
+        {
+            "statement": "Stars produce their own light",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Pearl necklaces adorned many pillars",
+            "truth": true,
+            "reference": "sundara_kanda_2_45"
+        },
+        {
+            "statement": "The palace had no artificial lighting",
+            "truth": false,
+            "reference": "sundara_kanda_2_50"
+        },
+        {
+            "statement": "The human eye sees in color",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman saw beautiful wall paintings",
+            "truth": true,
+            "reference": "sundara_kanda_2_55"
+        },
+        {
+            "statement": "There were no flowers in the palace",
+            "truth": false,
+            "reference": "sundara_kanda_2_60"
+        },
+        {
+            "statement": "Mountains form through plate tectonics",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The palace had crystal staircases",
+            "truth": true,
+            "reference": "sundara_kanda_2_65"
+        },
+        {
+            "statement": "Hanuman searched only the ground floor",
+            "truth": false,
+            "reference": "sundara_kanda_2_70"
+        },
+        {
+            "statement": "Blood carries oxygen in the body",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Copper conducts electricity well",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman found Sita in Ashoka grove",
+            "truth": true,
+            "reference": "sundara_kanda_3_15"
+        },
+        {
+            "statement": "The human liver can regenerate",
+            "truth": "NULL", 
+            "reference": ""
+        },
+        {
+            "statement": "Sita was wearing all her royal ornaments",
+            "truth": false,
+            "reference": "sundara_kanda_3_17"
+        },
+        {
+            "statement": "Hanuman introduced himself as Rama's messenger",
+            "truth": true,
+            "reference": "sundara_kanda_4_3"
+        },
+        {
+            "statement": "Glaciers store fresh water",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Ravana visited Sita multiple times daily",
+            "truth": false,
+            "reference": "sundara_kanda_3_32"
+        },
+        {
+            "statement": "Fish breathe through gills",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sita gave her hair ornament to Hanuman",
+            "truth": true,
+            "reference": "sundara_kanda_4_8" 
+        },
+        {
+            "statement": "Hanuman burned Lanka at midnight",
+            "truth": false,
+            "reference": "sundara_kanda_5_5"
+        },
+        {
+            "statement": "Plasma is the fourth state of matter",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Rakshasis guarded Sita in shifts",
+            "truth": true,
+            "reference": "sundara_kanda_3_20"
+        },
+        {
+            "statement": "The sun is a medium-sized star",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman killed all demons in Lanka",
+            "truth": false,
+            "reference": "sundara_kanda_5_10"
+        },
+        {
+            "statement": "Oxygen makes up 21% of air",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sita was under a Shimshupa tree",
+            "truth": true,
+            "reference": "sundara_kanda_3_6"
+        },
+        {
+            "statement": "Spiders have eight legs",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman grew back to his original size before meeting Sita",
+            "truth": false,
+            "reference": "sundara_kanda_3_9"
+        },
+        {
+            "statement": "Vibrations create sound waves",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman gave Rama's ring to Sita",
+            "truth": true,
+            "reference": "sundara_kanda_4_5"
+        },
+        {
+            "statement": "All metals conduct heat",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Trijata had a dream about Rama's victory",
+            "truth": true,
+            "reference": "sundara_kanda_3_25"
+        },
+        {
+            "statement": "Hanuman left Lanka without being noticed",
+            "truth": false,
+            "reference": "sundara_kanda_5_1"
+        },
+        {
+            "statement": "The brain controls body temperature",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Sita was counting days until Rama's deadline",
+            "truth": true,
+            "reference": "sundara_kanda_3_30"
+        },
+        {
+            "statement": "Hanuman destroyed Ravana's pleasure garden", 
+            "truth": true,
+            "reference": "sundara_kanda_8_1"
+        },
+        {
+            "statement": "Cells are the building blocks of life",
+            "truth": "NULL", 
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman allowed himself to be captured",
+            "truth": true,
+            "reference": "sundara_kanda_8_5"
+        },
+        {
+            "statement": "Ravana ordered Hanuman to be killed immediately",
+            "truth": false,
+            "reference": "sundara_kanda_8_10"
+        },
+        {
+            "statement": "Gravity keeps planets in orbit",
+            "truth": "NULL",
+            "reference": ""  
+        },
+        {
+            "statement": "Vibhishana advised against killing Hanuman",
+            "truth": true,
+            "reference": "sundara_kanda_8_15"
+        },
+        {
+            "statement": "Sita tried to rescue Hanuman",
+            "truth": false,
+            "reference": "sundara_kanda_8_20"
+        },
+        {
+            "statement": "The heart pumps blood through vessels",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Demons set Hanuman's tail on fire",
+            "truth": true,
+            "reference": "sundara_kanda_8_25"
+        },
+        {
+            "statement": "Hanuman extinguished the fire with water",
+            "truth": false,
+            "reference": "sundara_kanda_8_30"
+        },
+        {
+            "statement": "Plants convert sunlight to energy",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman used his burning tail to set Lanka ablaze",
+            "truth": true,
+            "reference": "sundara_kanda_8_35"
+        },
+        {
+            "statement": "All of Lanka's buildings were destroyed",
+            "truth": false,
+            "reference": "sundara_kanda_8_40"
+        },
+        {
+            "statement": "Atoms contain protons and neutrons",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman visited Sita again before leaving Lanka",
+            "truth": true,
+            "reference": "sundara_kanda_8_45"
+        },
+        {
+            "statement": "Sita gave Hanuman her necklace",
+            "truth": false,
+            "reference": "sundara_kanda_8_50"
+        },
+        {
+            "statement": "Water exists in three states",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman reported success to Jambavan",
+            "truth": true,
+            "reference": "sundara_kanda_9_5"
+        },
+        {
+            "statement": "The search party returned directly to Kishkindha",
+            "truth": false,
+            "reference": "sundara_kanda_9_10"
+        },
+        {
+            "statement": "Muscles enable body movement",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "Hanuman described Lanka's defenses in detail",
+            "truth": true,
+            "reference": "sundara_kanda_9_15"
+        },
+        {
+            "statement": "Angada doubted Hanuman's success",
+            "truth": false,
+            "reference": "sundara_kanda_9_20"
+        },
+        {
+            "statement": "The brain processes information",
+            "truth": "NULL",
+            "reference": ""
+        },
+        {
+            "statement": "The monkeys celebrated by eating honey",
+            "truth": true,
+            "reference": "sundara_kanda_9_25"
+        },
+        {
+            "statement": "Hanuman flew back without resting",
+            "truth": false,
+            "reference": "sundara_kanda_9_30"
+        }     
+    ]
+}
